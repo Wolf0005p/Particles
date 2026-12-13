@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Particles.vcxproj" Id="6c195ad8-9167-450a-a1d0-676d2978c506" />
+</Solution>
